@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Void API provides a free REST API designed for developers building applications and bots. It offers ready‑to‑use endpoints that require an API key obtainable via a simple login page. The service includes documentation, example use‑cases, and a quick‑start guide to help integrate the API quickly. With open access and no cost, it aims to simplify adding functionality such as messaging, data retrieval, and automation to any app.
+Void API delivers a free, publicly accessible REST API aimed at developers creating applications, bots, and integrations. The platform provides a collection of ready‑to‑use endpoints covering messaging, data retrieval, and automation tasks. Access is granted via a simple API key obtained from a lightweight login page, and comprehensive documentation, example use‑cases, and a quick‑start guide are available to help developers get started quickly without any cost.
 
 **Areas:** API · Free · REST · Bots · Apps
 
@@ -72,7 +72,7 @@ Void API provides a free REST API designed for developers building applications 
 
 Everything profiled for Void API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ivoid-web-id/](https://apis.io/providers/ivoid-web-id/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (12)
 
 - [Void API AI (Artificial Intelligence) API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-ai-artificial-intelligence-api/) — The AI (Artificial Intelligence) API from Void API — 3 operation(s) for ai (artificial intelligence).
 - [Void API Anime Reactions API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-anime-reactions-api/) — The Anime Reactions API from Void API — 97 operation(s) for anime reactions.
@@ -84,6 +84,8 @@ Everything profiled for Void API is published on APIs.io rather than in this rep
 - [Void API Search Tools API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-search-tools-api/) — The Search Tools API from Void API — 2 operation(s) for search tools.
 - [Void API Stalk API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-stalk-api/) — The Stalk API from Void API — 3 operation(s) for stalk.
 - [Void API Tools API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-tools-api/) — The Tools API from Void API — 3 operation(s) for tools.
+- [Void API AI (Artificial Intelligence) API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-ai-artificial-intelligence-api/) — The AI (Artificial Intelligence) API from Void API — 3 operation(s) for ai (artificial intelligence).
+- [Void API Anime Reactions API](https://apis.io/apis/ivoid-web-id/ivoid-web-id-anime-reactions-api/) — The Anime Reactions API from Void API — 97 operation(s) for anime reactions.
 
 ### Published properties
 
@@ -93,7 +95,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ivoid Web Id Agentic Access](https://apis.io/agentic-access/ivoid-web-id/ivoid-web-id-agentic-access/)
+- [Void API Agentic Access](https://apis.io/agentic-access/ivoid-web-id/ivoid-web-id-agentic-access/)
 
 #### Governance rules (1)
 
@@ -105,7 +107,7 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ivoid Web Id Domain Security](https://apis.io/security/ivoid-web-id/ivoid-web-id-domain-security/)
+- [Void API Domain Security](https://apis.io/security/ivoid-web-id/ivoid-web-id-domain-security/)
 
 ## Where to find this API
 
@@ -119,21 +121,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://ivoid.web.id/articles)
 - [Terms of service](https://ivoid.web.id/terms)
 - [Privacy policy](https://app.web.id/privacy)
+- [GitHub](https://github.com/i1void)
+- [Status](https://ivoid.web.id/status)
 
 ## API Evangelist rating
 
-**Kin Score 38.9** — thin · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 40.5** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 40.4 |
 | Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 34.2 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 27.7 |
 
-**Agent readiness 27.7** — agent-aware
+**Agent readiness 28.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,8 +151,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | yes |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -160,7 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ivoid-web-id/](https://apis.io/providers/ivoid-web-id/).
 
